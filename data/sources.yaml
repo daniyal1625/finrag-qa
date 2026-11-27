@@ -1,0 +1,138 @@
+# Public corpus manifest for finrag-qa.
+#
+# Rules (see AGENTS.md):
+#   * public, directly downloadable documents only;
+#   * no PDFs committed — `make download` fetches these into data/raw/;
+#   * `status: ready`              -> downloaded by scripts/download.py
+#     `status: pending_confirmation` -> needs the user to pick a candidate first
+#     `status: blocked`              -> server refused or URL is dead; manual step required
+#
+# Every entry keeps `filename`, `cover_keywords` and `min_pages` so the downloader can
+# verify it got the document it asked for instead of an error page or a different edition.
+#
+# Optional pins (checked after transfer, never bypassed):
+#   expected_pages   exact page count; a mismatch fails verification
+#   expected_sha256  exact file hash; a mismatch REJECTS the file and stops the run
+#   verify_pages     how many leading pages to search for `cover_keywords` (default 3)
+
+documents:
+  - id: lucky_ar_2025
+    title: Lucky Cement Limited - Annual Report 2025 (year ended June 30, 2025)
+    company: Lucky Cement
+    report_label: Annual Report 2025
+    period: FY ended June 30, 2025
+    period_end_date: 2025-06-30
+    publisher: Lucky Cement Limited
+    kind: company_annual_report
+    market: PSX
+    filename: lucky_ar_2025.pdf
+    url: https://assets.lucky-cement.com/Annual_Report_2025_7c9f8f1249.pdf
+    status: ready
+    min_pages: 400
+    expected_pages: 430
+    expected_sha256: 86536c063b7fbcd0374a25e82dc1577e4d868591016e58439491d3b6ab880e11
+    # Pages 1-2 are an image-only cover spread and page 3 is a full-page graphic, so the
+    # keywords only become machine-readable from page 4. Ten pages is the agreed window.
+    verify_pages: 10
+    cover_keywords: ["Annual Report 2025", "year ended June 30, 2025"]
+    notes: >
+      Official investor-relations file (Financial Year 2025 -> Annual Report 2025).
+      Verified 2026-11-17: 430 pages, 14,125,213 bytes, both cover keywords present
+      (page 4 onwards). The PSX copy at /download/document/271222.pdf is only the first
+      42 pages of this report and was rejected - do not use it. The assets host is a
+      CMS URL, so the file is pinned by sha256: if the hash changes, stop and report
+      instead of silently accepting a new edition. See docs/data.md.
+
+  - id: sbp_aar_2025
+    title: State Bank of Pakistan - Annual Report FY2025
+    company: State Bank of Pakistan
+    report_label: Annual Report FY2025
+    period: FY ended June 30, 2025
+    period_end_date: 2025-06-30
+    publisher: State Bank of Pakistan
+    kind: central_bank_annual_report
+    market: SBP
+    filename: sbp_aar_2025.pdf
+    url: https://www.sbp.org.pk/reports/annual/aarFY25/Complete.pdf
+    status: ready
+    min_pages: 100
+    expected_pages: 194
+    expected_sha256: 4a0b71901e42f5b70450b7ddef35eaf2e0d046478e65e8943cd33ea8cce08a13
+    cover_keywords: ["State Bank of Pakistan", "Annual Report"]
+    notes: >
+      Reachable with a normal User-Agent (ranged GET returned HTTP 206,
+      application/pdf, 4,127,912 bytes). HEAD requests are rejected with 403, so the
+      downloader must use GET streaming, not HEAD. 194 pages, parsed to 918 chunks.
+
+  - id: bank_ar_2025
+    title: MCB Bank Limited - Annual Report 2025
+    company: MCB Bank
+    report_label: Annual Report 2025
+    period: FY ended December 31, 2025
+    period_end_date: 2025-12-31
+    publisher: MCB Bank Limited
+    kind: company_annual_report
+    market: PSX
+    filename: bank_ar_2025.pdf
+    url: https://dps.psx.com.pk/download/document/272127.pdf
+    status: ready
+    min_pages: 400
+    expected_pages: 598
+    expected_sha256: 5fac37b238aba3aec8998ce43851bb8e635e9e8b03d9eb38462a8da98441bbdd
+    # Cover art on pages 1-2 has no text layer; "Annual Report 2025" first appears on
+    # page 3 and "MCB Bank" on page 5.
+    verify_pages: 5
+    cover_keywords: ["Annual Report 2025", "MCB Bank"]
+    notes: >
+      Option 1 chosen by the user. 598 pages, 14,687,307 bytes, byte-identical to
+      https://financials.psx.com.pk/lib/DownloadPDF.php?id=272127. HBL AR 2025
+      (412 pages) remains the documented fallback; see docs/bank-candidates.md.
+
+  - id: sec_10k_a
+    title: AMD - Form 10-K for fiscal year 2022
+    company: AMD
+    report_label: Form 10-K
+    period: FY ended December 31, 2022
+    period_end_date: 2022-12-31
+    publisher: Advanced Micro Devices, Inc.
+    kind: sec_10k
+    market: SEC
+    filename: sec_10k_a.pdf
+    url: https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AMD_2022_10K.pdf
+    status: ready
+    min_pages: 50
+    expected_pages: 121
+    expected_sha256: a3bd74088fae0ad4aa03d04998a1f4c64fd0b3c693841601b0ac49b46cf5c1f4
+    cover_keywords: ["FORM 10-K", "AMD"]
+    financebench_doc_name: AMD_2022_10K
+    notes: >
+      FinanceBench sample document AMD_2022_10K (doc_name in the dataset). 121 pages,
+      5,122,473 bytes. Carries 7 of the 14 FinanceBench questions; gold answers come
+      from the dataset, not from this project.
+
+  - id: sec_10k_b
+    title: American Express - Form 10-K for fiscal year 2022
+    company: American Express
+    report_label: Form 10-K
+    period: FY ended December 31, 2022
+    period_end_date: 2022-12-31
+    publisher: American Express Company
+    kind: sec_10k
+    market: SEC
+    filename: sec_10k_b.pdf
+    url: https://raw.githubusercontent.com/patronus-ai/financebench/main/pdfs/AMERICANEXPRESS_2022_10K.pdf
+    status: ready
+    min_pages: 50
+    expected_pages: 260
+    expected_sha256: d3bbc7ab23d6160e07eab50a359e4d68c40efff9fde3baa168e7c40e06f568e6
+    cover_keywords: ["FORM 10-K", "American Express"]
+    financebench_doc_name: AMERICANEXPRESS_2022_10K
+    notes: >
+      FinanceBench sample document AMERICANEXPRESS_2022_10K. 260 pages, 2,436,166
+      bytes. Carries the other 7 FinanceBench questions.
+
+# Rejected, kept for the record so it is not proposed again:
+#   PSX https://dps.psx.com.pk/download/document/271222.pdf
+#     42 pages, sha256 f1e1770973d236b4160aacf121ab63a3d425716ebc806f28ad04a0e6dc5199ef,
+#     pages 1-2 image-only, page 3 marketing blurb. It is a 42-page extract of the
+#     430-page report, not the report itself.

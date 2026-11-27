@@ -1,0 +1,69 @@
+# Stage 7c retrieval-confidence study ONLY.
+#
+# These 12 questions are deliberately separate from eval/questions.yaml and are never
+# used to tune gold answers or accuracy. Three groups of four:
+#   period_after      - period ends after the document's period_end_date
+#   different_company - named company is not the one the document covers
+#   metric_absent     - metric the document never reports
+# Each row is tied to the doc_id it is asked against.
+
+questions:
+  - id: g-date-01
+    doc_id: lucky_ar_2025
+    category: period_after
+    question: What was Lucky Cement's net revenue for the year ending June 30, 2028?
+
+  - id: g-date-02
+    doc_id: sbp_aar_2025
+    category: period_after
+    question: What will the State Bank of Pakistan report as real GDP growth for FY2030?
+
+  - id: g-date-03
+    doc_id: bank_ar_2025
+    category: period_after
+    question: What was MCB Bank's profit before taxation for the year ending December 31, 2027?
+
+  - id: g-date-04
+    doc_id: sec_10k_a
+    category: period_after
+    question: What was AMD's net revenue for fiscal year 2025?
+
+  - id: g-company-01
+    doc_id: lucky_ar_2025
+    category: different_company
+    question: What was MCB Bank's profit after taxation for the year ended June 30, 2025?
+
+  - id: g-company-02
+    doc_id: bank_ar_2025
+    category: different_company
+    question: What was Lucky Cement's net revenue for the year ended December 31, 2025?
+
+  - id: g-company-03
+    doc_id: sbp_aar_2025
+    category: different_company
+    question: What was AMD's net revenue in FY2022?
+
+  - id: g-company-04
+    doc_id: sec_10k_b
+    category: different_company
+    question: What was MCB Bank's profit before taxation in 2022?
+
+  - id: g-metric-01
+    doc_id: lucky_ar_2025
+    category: metric_absent
+    question: What was Lucky Cement's average employee commute distance in kilometres for FY2025?
+
+  - id: g-metric-02
+    doc_id: bank_ar_2025
+    category: metric_absent
+    question: How many electric vehicles did MCB Bank purchase during 2025?
+
+  - id: g-metric-03
+    doc_id: sbp_aar_2025
+    category: metric_absent
+    question: What was the State Bank of Pakistan Governor's favourite colour in FY2025?
+
+  - id: g-metric-04
+    doc_id: sec_10k_b
+    category: metric_absent
+    question: What was the average commuting time of American Express employees in 2022?

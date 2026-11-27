@@ -1,0 +1,41 @@
+{
+  "config_fingerprint": "aa86a62716a23183",
+  "k_values": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "merged_from": [
+    "eval\\results\\stage5_partial_fast\\retrieval_records.partial.jsonl",
+    "eval\\results\\stage5_partial\\retrieval_records.partial.jsonl"
+  ],
+  "modes": [
+    "doc_given",
+    "all"
+  ],
+  "n_questions": 50,
+  "outputs": {
+    "document": "eval\\results\\retrieval_document.csv",
+    "overall": "eval\\results\\retrieval_overall.csv",
+    "qtype": "eval\\results\\retrieval_qtype.csv",
+    "split": "eval\\results\\retrieval_split.csv",
+    "summary": "eval\\results\\retrieval_summary.md"
+  },
+  "seed": 42,
+  "sha256": {
+    "chunks_basic": "706ff9542e4872009a54c7febbe199861a65ae75d778f827ebb8b8e940047380",
+    "chunks_improved": "d8f36f51ea77c7e3afd6f27db543d3dd08077f22b4141a7ae54f70104d5a698a",
+    "questions": "b6c98514050f9bd4d52d2f5cbdb1a952bd9649efb317a6a9f1402297d2244ee7"
+  },
+  "variants": [
+    "dense_basic",
+    "dense_improved",
+    "bm25_improved",
+    "hybrid_improved",
+    "hybrid_rerank_improved",
+    "hybrid_rerank_improved_alt",
+    "hybrid_rerank_basic",
+    "dense_rerank_improved"
+  ]
+}

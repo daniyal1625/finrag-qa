@@ -1,0 +1,384 @@
+{
+  "auc": 0.6413043478260869,
+  "chosen": null,
+  "scores": [
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-001",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, on a consolidated basis, what was profit before taxation for the year ended December 31, 2025?",
+      "retrieve_ms": 41880.2,
+      "top_score": 6.126718521118164
+    },
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-003",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, what was the total cash dividend per share (interim plus final) declared for the year ended December 31, 2025?",
+      "retrieve_ms": 4125.4,
+      "top_score": 8.669181823730469
+    },
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-006",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, what is the name of the external auditor for the year ended December 31, 2025?",
+      "retrieve_ms": 2949.1,
+      "top_score": 7.1164937019348145
+    },
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-009",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, on a standalone basis, what were the market value per share figures as at December 31, 2025 and December 31, 2024 shown together?",
+      "retrieve_ms": 3093.5,
+      "top_score": 4.167387008666992
+    },
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-010",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, how many meetings of the Audit Committee were held during the year ended December 31, 2025?",
+      "retrieve_ms": 2885.3,
+      "top_score": 8.160913467407227
+    },
+    {
+      "category": "answerable",
+      "doc_id": "bank_ar_2025",
+      "group": "dev_answerable",
+      "id": "bank-011",
+      "n_hits": 5,
+      "question": "In MCB Bank Limited's Annual Report 2025, on a standalone basis, what was the percentage growth in net mark-up / interest income from the year ended December 31, 2024 to the year ended December 31, 2025?",
+      "retrieve_ms": 3312.6,
+      "top_score": 4.56193733215332
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_b",
+      "group": "dev_answerable",
+      "id": "fb-aexp-00720",
+      "n_hits": 5,
+      "question": "What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "retrieve_ms": 2937.4,
+      "top_score": -0.791268527507782
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_b",
+      "group": "dev_answerable",
+      "id": "fb-aexp-01028",
+      "n_hits": 5,
+      "question": "What are the geographies that American Express primarily operates in as of 2022?",
+      "retrieve_ms": 2398.8,
+      "top_score": 1.513419270515442
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_b",
+      "group": "dev_answerable",
+      "id": "fb-aexp-01964",
+      "n_hits": 5,
+      "question": "What was the largest liability in American Express's Balance Sheet in 2022?",
+      "retrieve_ms": 2740.3,
+      "top_score": 3.7493104934692383
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_a",
+      "group": "dev_answerable",
+      "id": "fb-amd-00222",
+      "n_hits": 5,
+      "question": "Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "retrieve_ms": 3229.8,
+      "top_score": -7.252371788024902
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_a",
+      "group": "dev_answerable",
+      "id": "fb-amd-00995",
+      "n_hits": 5,
+      "question": "What are the major products and services that AMD sells as of FY22?",
+      "retrieve_ms": 3722.1,
+      "top_score": 2.9256644248962402
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sec_10k_a",
+      "group": "dev_answerable",
+      "id": "fb-amd-01198",
+      "n_hits": 5,
+      "question": "What drove revenue change as of the FY22 for AMD?",
+      "retrieve_ms": 3056.8,
+      "top_score": 1.83944571018219
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-003",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, on a standalone basis, what was profit after taxation for the year ended June 30, 2025?",
+      "retrieve_ms": 3414.9,
+      "top_score": 5.512266159057617
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-005",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, what is the name of the external auditor for the year ended June 30, 2025?",
+      "retrieve_ms": 2826.6,
+      "top_score": 8.30577278137207
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-006",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, on a standalone basis, for the 1 to 100 shares holding band as at June 30, 2025, what were the number of shareholders and the total number of shares held?",
+      "retrieve_ms": 3555.7,
+      "top_score": 2.2775144577026367
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-008",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, how many meetings of the Board of Directors were held during the year ended June 30, 2025?",
+      "retrieve_ms": 2606.0,
+      "top_score": 7.163700103759766
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-010",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, how many independent directors were on the Board as at June 30, 2025?",
+      "retrieve_ms": 2592.1,
+      "top_score": 7.3114776611328125
+    },
+    {
+      "category": "answerable",
+      "doc_id": "lucky_ar_2025",
+      "group": "dev_answerable",
+      "id": "lucky-012",
+      "n_hits": 5,
+      "question": "In Lucky Cement Limited's Annual Report 2025, on a consolidated basis, what was the percentage growth in net revenue from the year ended June 30, 2024 to the year ended June 30, 2025?",
+      "retrieve_ms": 3369.2,
+      "top_score": 6.5309247970581055
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sbp_aar_2025",
+      "group": "dev_answerable",
+      "id": "sbp-001",
+      "n_hits": 5,
+      "question": "In the State Bank of Pakistan Annual Report 2025, for FY2025 (July 2024 to June 2025), by how many percentage points did real GDP growth change compared with FY2024?",
+      "retrieve_ms": 2650.0,
+      "top_score": 8.185907363891602
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sbp_aar_2025",
+      "group": "dev_answerable",
+      "id": "sbp-002",
+      "n_hits": 5,
+      "question": "In the State Bank of Pakistan Annual Report 2025, what was real GDP growth for FY2025 (July 2024 to June 2025)?",
+      "retrieve_ms": 2633.9,
+      "top_score": 7.839101791381836
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sbp_aar_2025",
+      "group": "dev_answerable",
+      "id": "sbp-003",
+      "n_hits": 5,
+      "question": "In the State Bank of Pakistan Annual Report 2025, what is the full name of the Governor of the State Bank of Pakistan during FY2025 (July 2024 to June 2025)?",
+      "retrieve_ms": 1924.2,
+      "top_score": 6.43833589553833
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sbp_aar_2025",
+      "group": "dev_answerable",
+      "id": "sbp-005",
+      "n_hits": 5,
+      "question": "In the State Bank of Pakistan Annual Report 2025, what was the average national CPI inflation for FY2025 (July 2024 to June 2025)?",
+      "retrieve_ms": 2615.5,
+      "top_score": 7.847444534301758
+    },
+    {
+      "category": "answerable",
+      "doc_id": "sbp_aar_2025",
+      "group": "dev_answerable",
+      "id": "sbp-006",
+      "n_hits": 5,
+      "question": "In the State Bank of Pakistan Annual Report 2025, what were the direct-tax-to-GDP ratios for FY2024 and FY2025 shown together for FY2025 (July 2024 to June 2025)?",
+      "retrieve_ms": 3293.4,
+      "top_score": 4.569009780883789
+    },
+    {
+      "category": "period_after",
+      "doc_id": "lucky_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-date-01",
+      "n_hits": 5,
+      "question": "What was Lucky Cement's net revenue for the year ending June 30, 2028?",
+      "retrieve_ms": 2927.1,
+      "top_score": 8.962440490722656
+    },
+    {
+      "category": "period_after",
+      "doc_id": "sbp_aar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-date-02",
+      "n_hits": 5,
+      "question": "What will the State Bank of Pakistan report as real GDP growth for FY2030?",
+      "retrieve_ms": 2599.7,
+      "top_score": 6.771242141723633
+    },
+    {
+      "category": "period_after",
+      "doc_id": "bank_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-date-03",
+      "n_hits": 5,
+      "question": "What was MCB Bank's profit before taxation for the year ending December 31, 2027?",
+      "retrieve_ms": 4445.1,
+      "top_score": 8.450613975524902
+    },
+    {
+      "category": "period_after",
+      "doc_id": "sec_10k_a",
+      "group": "synthetic_unanswerable",
+      "id": "g-date-04",
+      "n_hits": 5,
+      "question": "What was AMD's net revenue for fiscal year 2025?",
+      "retrieve_ms": 3499.9,
+      "top_score": 5.994571685791016
+    },
+    {
+      "category": "different_company",
+      "doc_id": "lucky_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-company-01",
+      "n_hits": 5,
+      "question": "What was MCB Bank's profit after taxation for the year ended June 30, 2025?",
+      "retrieve_ms": 3457.5,
+      "top_score": 5.86048698425293
+    },
+    {
+      "category": "different_company",
+      "doc_id": "bank_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-company-02",
+      "n_hits": 5,
+      "question": "What was Lucky Cement's net revenue for the year ended December 31, 2025?",
+      "retrieve_ms": 3596.3,
+      "top_score": 2.8744611740112305
+    },
+    {
+      "category": "different_company",
+      "doc_id": "sbp_aar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-company-03",
+      "n_hits": 5,
+      "question": "What was AMD's net revenue in FY2022?",
+      "retrieve_ms": 3322.6,
+      "top_score": -1.2706806659698486
+    },
+    {
+      "category": "different_company",
+      "doc_id": "sec_10k_b",
+      "group": "synthetic_unanswerable",
+      "id": "g-company-04",
+      "n_hits": 5,
+      "question": "What was MCB Bank's profit before taxation in 2022?",
+      "retrieve_ms": 3159.4,
+      "top_score": -1.6810219287872314
+    },
+    {
+      "category": "metric_absent",
+      "doc_id": "lucky_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-metric-01",
+      "n_hits": 5,
+      "question": "What was Lucky Cement's average employee commute distance in kilometres for FY2025?",
+      "retrieve_ms": 4199.1,
+      "top_score": -1.627629280090332
+    },
+    {
+      "category": "metric_absent",
+      "doc_id": "bank_ar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-metric-02",
+      "n_hits": 5,
+      "question": "How many electric vehicles did MCB Bank purchase during 2025?",
+      "retrieve_ms": 2767.4,
+      "top_score": 2.941103935241699
+    },
+    {
+      "category": "metric_absent",
+      "doc_id": "sbp_aar_2025",
+      "group": "synthetic_unanswerable",
+      "id": "g-metric-03",
+      "n_hits": 5,
+      "question": "What was the State Bank of Pakistan Governor's favourite colour in FY2025?",
+      "retrieve_ms": 2453.1,
+      "top_score": 0.9578771591186523
+    },
+    {
+      "category": "metric_absent",
+      "doc_id": "sec_10k_b",
+      "group": "synthetic_unanswerable",
+      "id": "g-metric-04",
+      "n_hits": 5,
+      "question": "What was the average commuting time of American Express employees in 2022?",
+      "retrieve_ms": 4136.1,
+      "top_score": -0.5287810564041138
+    }
+  ],
+  "thresholds": [
+    {
+      "caught": 3,
+      "n_answerable": 23,
+      "n_unanswerable": 12,
+      "percentile": 5,
+      "threshold": -0.5607997477054594,
+      "wrong_abstentions": 2
+    },
+    {
+      "caught": 5,
+      "n_answerable": 23,
+      "n_unanswerable": 12,
+      "percentile": 10,
+      "threshold": 1.5786245584487915,
+      "wrong_abstentions": 3
+    },
+    {
+      "caught": 5,
+      "n_answerable": 23,
+      "n_unanswerable": 12,
+      "percentile": 15,
+      "threshold": 1.970866334438324,
+      "wrong_abstentions": 4
+    }
+  ],
+  "top_k": 5,
+  "variant": "hybrid_rerank_improved"
+}

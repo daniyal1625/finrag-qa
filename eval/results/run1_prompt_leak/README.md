@@ -1,0 +1,1 @@
+Run 1 used a prompt example that equalled a gold answer (Rs. 33,092,162 thousand (unconsolidated), and 3.0%); results are contaminated and kept only as a documented finding. Do not quote them as headline results.

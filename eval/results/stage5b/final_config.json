@@ -1,0 +1,6 @@
+{
+  "candidate_k": 30,
+  "rerank_k": 30,
+  "scope_adjust": true,
+  "strip_boilerplate": true
+}

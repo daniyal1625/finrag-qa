@@ -1,0 +1,878 @@
+{
+  "n_questions": 50,
+  "config_fingerprint": "ed4756363c61805b",
+  "sha256": {
+    "questions": "b6c98514050f9bd4d52d2f5cbdb1a952bd9649efb317a6a9f1402297d2244ee7",
+    "chunks_basic": "706ff9542e4872009a54c7febbe199861a65ae75d778f827ebb8b8e940047380",
+    "chunks_improved": "04eb7bcb02da766e7fd7fb36127fbae4c1b3eea3effe5f5fdbfbad21b9686304"
+  },
+  "summary": {
+    "basic_chunks": 5862,
+    "improved_chunks": 5672,
+    "improved_table_chunks": 1275,
+    "improved_table_chunks_with_units": 842,
+    "failing_question_ids": [
+      "bank-001",
+      "bank-005",
+      "bank-008",
+      "bank-011",
+      "fb-aexp-01981",
+      "fb-amd-00757",
+      "lucky-006",
+      "lucky-009",
+      "sbp-007",
+      "sbp-008"
+    ],
+    "n_system_failures": 14,
+    "diagnosis_counts": {
+      "(a) table not extracted": 6,
+      "(b) number split/mangled in chunk text": 2,
+      "(c) value on page but in different chunk than expected": 6
+    }
+  },
+  "rows": [
+    {
+      "qid": "bank-001",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        461
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [461]; gold_value=125118917 (thousands)"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 125118917 (thousands)"
+      ]
+    },
+    {
+      "qid": "bank-002",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        461,
+        462
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-003",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        114,
+        136,
+        187,
+        578
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-004",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        331,
+        391
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-005",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        331
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [331]; gold_value=145602310 (thousands)"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 145602310 (thousands)"
+      ]
+    },
+    {
+      "qid": "bank-006",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        47,
+        329,
+        459
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-007",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        115,
+        136
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-008",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        331
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [331]; gold_value=115453086 (thousands)"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 115453086 (thousands)"
+      ]
+    },
+    {
+      "qid": "bank-009",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        115
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-010",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        254,
+        258
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-011",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        331
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: derived evidence absent from gold page(s) [331]; operands=['145,602,310', '149,094,568']"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 145,602,310",
+        "basic: 149,094,568"
+      ]
+    },
+    {
+      "qid": "bank-012",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        114,
+        187,
+        331,
+        391,
+        578
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "bank-013",
+      "doc_id": "bank_ar_2025",
+      "pages": [
+        252
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-00476",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        1
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-00720",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        96
+      ],
+      "kind": "na",
+      "basic_page": true,
+      "basic_evidence": null,
+      "improved_page": true,
+      "improved_evidence": null,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-00723",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        96
+      ],
+      "kind": "na",
+      "basic_page": true,
+      "basic_evidence": null,
+      "improved_page": true,
+      "improved_evidence": null,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-01028",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        155
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-01351",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        44
+      ],
+      "kind": "na",
+      "basic_page": true,
+      "basic_evidence": null,
+      "improved_page": true,
+      "improved_evidence": null,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-01964",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        98
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-aexp-01981",
+      "doc_id": "sec_10k_b",
+      "pages": [
+        45
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": false,
+      "failures": [
+        "basic: text evidence absent from gold page(s) [45]; must_include=[['yes']]",
+        "improved: text evidence absent from gold page(s) [45]; must_include=[['yes']]"
+      ],
+      "diagnoses": [
+        "basic: (c) value on page but in different chunk than expected",
+        "improved: (c) value on page but in different chunk than expected"
+      ],
+      "missing": [
+        "basic: yes",
+        "improved: yes"
+      ]
+    },
+    {
+      "qid": "fb-amd-00222",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        56
+      ],
+      "kind": "na",
+      "basic_page": true,
+      "basic_evidence": null,
+      "improved_page": true,
+      "improved_evidence": null,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-amd-00563",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        48
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-amd-00757",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        12
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": false,
+      "failures": [
+        "basic: text evidence absent from gold page(s) [12]; must_include=[['yes'], ['16%', '16 percent']]",
+        "improved: text evidence absent from gold page(s) [12]; must_include=[['yes'], ['16%', '16 percent']]"
+      ],
+      "diagnoses": [
+        "basic: (c) value on page but in different chunk than expected",
+        "improved: (c) value on page but in different chunk than expected"
+      ],
+      "missing": [
+        "basic: yes",
+        "improved: yes"
+      ]
+    },
+    {
+      "qid": "fb-amd-00917",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        43
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-amd-00995",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        4
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-amd-01198",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        43
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "fb-amd-01279",
+      "doc_id": "sec_10k_a",
+      "pages": [
+        58
+      ],
+      "kind": "na",
+      "basic_page": true,
+      "basic_evidence": null,
+      "improved_page": true,
+      "improved_evidence": null,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-001",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        292
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-002",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        292
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-003",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        241
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-004",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        68
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-005",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        69
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-006",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        366
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": false,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [366]; gold_value=7982 (units)",
+        "improved: number evidence absent from gold page(s) [366]; gold_value=7982 (units)"
+      ],
+      "diagnoses": [
+        "basic: (b) number split/mangled in chunk text",
+        "improved: (b) number split/mangled in chunk text"
+      ],
+      "missing": [
+        "basic: 7982 (units)",
+        "improved: 7982 (units)"
+      ]
+    },
+    {
+      "qid": "lucky-007",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        72,
+        94,
+        282,
+        365
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-008",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        155
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-009",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        138
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": false,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [138]; gold_value=6 (units)",
+        "improved: number evidence absent from gold page(s) [138]; gold_value=6 (units)"
+      ],
+      "diagnoses": [
+        "basic: (c) value on page but in different chunk than expected",
+        "improved: (c) value on page but in different chunk than expected"
+      ],
+      "missing": [
+        "basic: 6 (units)",
+        "improved: 6 (units)"
+      ]
+    },
+    {
+      "qid": "lucky-010",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        140,
+        155
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-011",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        143,
+        292
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-012",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        143,
+        292
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-013",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        292
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "lucky-014",
+      "doc_id": "lucky_ar_2025",
+      "pages": [
+        69
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-001",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        40,
+        41
+      ],
+      "kind": "derived",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-002",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        41
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-003",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        7
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-004",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        29
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-005",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        80
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-006",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        96
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    },
+    {
+      "qid": "sbp-007",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        29
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [29]; gold_value=2113 (millions)"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 2113 (millions)"
+      ]
+    },
+    {
+      "qid": "sbp-008",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        29
+      ],
+      "kind": "number",
+      "basic_page": true,
+      "basic_evidence": false,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [
+        "basic: number evidence absent from gold page(s) [29]; gold_value=14506 (millions)"
+      ],
+      "diagnoses": [
+        "basic: (a) table not extracted"
+      ],
+      "missing": [
+        "basic: 14506 (millions)"
+      ]
+    },
+    {
+      "qid": "sbp-009",
+      "doc_id": "sbp_aar_2025",
+      "pages": [
+        17
+      ],
+      "kind": "text",
+      "basic_page": true,
+      "basic_evidence": true,
+      "improved_page": true,
+      "improved_evidence": true,
+      "failures": [],
+      "diagnoses": [],
+      "missing": []
+    }
+  ]
+}

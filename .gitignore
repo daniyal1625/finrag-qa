@@ -1,0 +1,59 @@
+# --- corpora and anything derived from them (never commit) -------------------
+# Everything under data/ is ignored except the curated source manifest itself.
+data/*
+!data/sources.yaml
+*.pdf
+*.PDF
+
+# --- vector stores / caches --------------------------------------------------
+chroma/
+chroma_db/
+.chroma/
+data/index/chroma/
+
+
+# --- local environment and secrets -------------------------------------------
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+
+# --- python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- logs --------------------------------------------------------------------
+*.log
+# .venv/ holds our install log; keep repo clean regardless
+
+# --- evaluation run internals -------------------------------------------------
+# Publish only derived summaries and the cleaned replay export.
+eval/results/**/cache/
+eval/results/**/*.partial.jsonl
+eval/results/**/rerank_scores.jsonl
+eval/results/**/answers.jsonl
+!eval/results/qwen2.5_3b/replay_answers.jsonl
+eval/results/retrieval_summary.md
+eval/results/stage5_partial/
+eval/results/stage5_partial_fast/
+eval/results/stage5b/no_units_tables.txt
+eval/results/stage6_smoke.txt
+eval/results/stage6b_smoke.txt
+eval/results/run1_prompt_leak/per_question.md
+eval/results/run1_prompt_leak/failures.csv
